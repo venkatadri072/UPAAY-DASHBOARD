@@ -1,0 +1,72 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  margin-bottom: 28px;
+  height: 64px;
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+}
+.topbar-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.topbar-search {
+  width: 360px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1.5px solid #ececec;
+  font-size: 17px;
+  background: #f6f7fb;
+  outline: none;
+}
+.topbar-search::placeholder {
+  color: #888ca0;
+  font-weight: 500;
+}
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.topbar-icon {
+  background: transparent;
+  border: none;
+  font-size: 21px;
+  cursor: pointer;
+  padding: 6px;
+  transition: background 0.1s;
+  border-radius: 8px;
+}
+.topbar-icon:hover {
+  background: #f6f7fb;
+}
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 4px 14px;
+  border: 1.5px solid #ececec;
+}
+.topbar-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.topbar-user-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #888ca0;
+  font-weight: 500;
+}
+.topbar-user-name {
+  font-weight: 700;
+  color: #282938;
+  font-size: 14px;
+}

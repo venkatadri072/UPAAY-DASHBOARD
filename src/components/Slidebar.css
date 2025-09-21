@@ -1,0 +1,129 @@
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ececec;
+  display: flex;
+  flex-direction: column;
+  padding-top: 24px;
+}
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px 32px 24px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.sidebar-avatar {
+  width: 28px;
+  height: 28px;
+  background: #a259ff;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+.sidebar-title {
+  color: #282938;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 24px;
+}
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  color: #888ca0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  gap: 12px;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 2px;
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-link.active,
+.sidebar-link:active,
+.sidebar-link:focus,
+.sidebar-link:hover {
+  background: #f6f7fb;
+  color: #6c63ff;
+}
+.sidebar-projects-section {
+  margin-top: 32px;
+  padding: 0 24px;
+}
+.sidebar-projects-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #888ca0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.sidebar-add-btn {
+  border: none;
+  background: #ececec;
+  color: #6767a7;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.sidebar-project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sidebar-project-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #888ca0;
+  background: transparent;
+  padding: 7px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.sidebar-project-item.selected {
+  background: #f6f7fb;
+  color: #282938;
+  font-weight: 600;
+}
+.sidebar-project-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+  display: inline-block;
+}
+.sidebar-project-name {
+}
+.sidebar-more {
+  margin-left: auto;
+  font-size: 18px;
+}
+.sidebar-bottom-hint {
+  margin-top: auto;
+  text-align: center;
+  padding: 24px 0 20px 0;
+}
+.sidebar-hint-icon {
+  background: #fdecaf;
+  border-radius: 30px;
+  font-size: 28px;
+  padding: 10px;
+  color: #fbc02d;
+}
